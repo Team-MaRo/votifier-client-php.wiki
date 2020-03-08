@@ -10,7 +10,7 @@ use D3strukt0r\VotifierClient\ServerType\NuVotifier;
 use D3strukt0r\VotifierClient\Vote;
 use D3strukt0r\VotifierClient\VoteType\ClassicVote;
 
-if (!is_null($_GET['username'])) {
+if (isset($_GET['username'])) {
     $serverType = new NuVotifier('127.0.0.1', null, 'MIIBIjANBgkqhkiG9w0BAQ...');
     $voteType = new ClassicVote($_GET['username'], 'Testing the Votifier client', $_SERVER['REMOTE_ADDR']);
     $vote = new Vote($voteType, $serverType);
