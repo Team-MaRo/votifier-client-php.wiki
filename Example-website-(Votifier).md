@@ -1,4 +1,5 @@
 Get the composer package: `composer require d3strukt0r/votifier-client`
+
 And then add this file to the website `index.php`
 ```php
 <?php
