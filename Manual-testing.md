@@ -109,4 +109,20 @@ You'll still need to change the location of the public key file, or maybe just p
 
 You now also just need an instance of Minecraft running with one of the supported Votifier plugins (or multiple ones if that even works).
 
-With this you can now run `php ManualTest.php`, `php ManualTest.php votifier`, `php ManualTest.php nuvotifierv1`, `php ManualTest.php nuvotifierv2`
+With this you can now run
+
+```shell
+php ManualTest.php
+```
+
+```shell
+php ManualTest.php votifier
+```
+
+```shell
+php ManualTest.php nuvotifierv1
+```
+
+```shell
+php ManualTest.php nuvotifierv2
+```
