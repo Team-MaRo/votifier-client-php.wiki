@@ -22,22 +22,22 @@ Inside the root directory create a file called `ManualTest.php` and put the foll
 define('DS', DIRECTORY_SEPARATOR);
 spl_autoload_register(
     function ($class) {
-        include getcwd() . DS . 'src' . DS . mb_substr(str_replace('\\', DS, $class), mb_strlen('D3strukt0r\\VotifierClient')) . '.php';
+        include getcwd() . DS . 'src' . DS . mb_substr(str_replace('\\', DS, $class), mb_strlen('D3strukt0r\\Votifier\\Client')) . '.php';
     }
 );
 
-use D3strukt0r\VotifierClient\Exception\NotVotifierException;
-use D3strukt0r\VotifierClient\Exception\NuVotifierChallengeInvalidException;
-use D3strukt0r\VotifierClient\Exception\NuVotifierException;
-use D3strukt0r\VotifierClient\Exception\NuVotifierSignatureInvalidException;
-use D3strukt0r\VotifierClient\Exception\NuVotifierUnknownServiceException;
-use D3strukt0r\VotifierClient\Exception\NuVotifierUsernameTooLongException;
-use D3strukt0r\VotifierClient\Exception\Socket\NoConnectionException;
-use D3strukt0r\VotifierClient\Exception\Socket\PackageNotReceivedException;
-use D3strukt0r\VotifierClient\Exception\Socket\PackageNotSentException;
-use D3strukt0r\VotifierClient\Server\NuVotifier;
-use D3strukt0r\VotifierClient\Server\Votifier;
-use D3strukt0r\VotifierClient\Vote\ClassicVote;
+use D3strukt0r\Votifier\Client\Exception\NotVotifierException;
+use D3strukt0r\Votifier\Client\Exception\NuVotifierChallengeInvalidException;
+use D3strukt0r\Votifier\Client\Exception\NuVotifierException;
+use D3strukt0r\Votifier\Client\Exception\NuVotifierSignatureInvalidException;
+use D3strukt0r\Votifier\Client\Exception\NuVotifierUnknownServiceException;
+use D3strukt0r\Votifier\Client\Exception\NuVotifierUsernameTooLongException;
+use D3strukt0r\Votifier\Client\Exception\Socket\NoConnectionException;
+use D3strukt0r\Votifier\Client\Exception\Socket\PackageNotReceivedException;
+use D3strukt0r\Votifier\Client\Exception\Socket\PackageNotSentException;
+use D3strukt0r\Votifier\Client\Server\NuVotifier;
+use D3strukt0r\Votifier\Client\Server\Votifier;
+use D3strukt0r\Votifier\Client\Vote\ClassicVote;
 
 $host = '127.0.0.1';
 $publicKey = file_get_contents(
